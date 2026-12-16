@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-232802-F18E-PrimesAttainingTheWilsonIndexHaveRelativeDensityZero",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "34a14926cdc5bcc10bfc3e54a1d1fb00cf52f28c81619fbcb0e5fefb520a4273",
+      "source": {
+        "revision": "e5ff34f49cb984be6858acf5c43121ab7bbe3b87",
+        "path": "README.md",
+        "sha256": "5ce8da7f7d90a73965521ce2e248933b1bcbe6f6931ac72298df0da826ce3350",
+        "authors": [
+          "G. E. Hardy",
+          "M. V. Subbarao"
+        ],
+        "locator": "Hardy and Subbarao, Section 3, “Some Open Problems,” Problem G, printed page 557, the second clause of the second sentence, on the little-o count of primes attaining the Wilson index.",
+        "prior_credit": "Hardy and Subbarao expressly predicted the little-o bound in the same sentence as the infinitude conjecture. Thomas F. Bloom’s Erdős Problems records the prediction in the note to Problem 1072."
+      },
+      "reading": {
+        "en": {
+          "statement": "Do the primes for which $f(p)=p-1$ have natural density zero relative to all primes? More precisely, does\n$$\n\\lim_{x\\to\\infty}\n\\frac{\\#\\{p\\le x:p\\text{ is prime and }f(p)=p-1\\}}{\\pi(x)}=0\n$$\nhold, where $\\pi(x)=\\#\\{p\\le x:p\\text{ is prime}\\}$ and $x$ runs through integers $x\\ge 2$? Hardy and Subbarao used a strict cutoff $p<x$ and predicted a count of $o(x/\\log x)$. The prime number theorem and the change of at most one prime at the cutoff give the equivalent relative-density formulation above.",
+          "title": "Primes attaining the Wilson index have relative density zero",
+          "value": "This fixes the predicted frequency of the primes attaining the Wilson index and records the normalization by the number of primes."
+        },
+        "zh": {
+          "statement": "满足 $f(p)=p-1$ 的素数相对于全体素数的自然密度是否为零？具体来说，以下极限是否成立？\n$$\n\\lim_{x\\to\\infty}\n\\frac{\\#\\{p\\le x:p\\text{ 为素数且 }f(p)=p-1\\}}{\\pi(x)}=0.\n$$\n这里 $\\pi(x)=\\#\\{p\\le x:p\\text{ 为素数}\\}$，$x$ 取整数且 $x\\ge 2$。Hardy 和 Subbarao 使用严格截点 $p<x$，并预期计数为 $o(x/\\log x)$。由素数定理，且两种截点至多相差一个素数，可得上面的等价相对密度表述。",
+          "title": "在威尔逊下标首次命中的素数是否具有相对密度零",
+          "value": "这条命题明确规定在威尔逊下标首次命中的素数应有的频率，并规定用全体素数的计数作分母。"
+        }
+      }
+    }
+  }
 }
